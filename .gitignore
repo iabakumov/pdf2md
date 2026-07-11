@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# pdf2md
+tessdata_best/
+mdfiles/
+._selftest/
